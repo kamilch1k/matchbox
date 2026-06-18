@@ -1,0 +1,10 @@
+/build/
+/build-*/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+.cache/
+compile_commands.json
+build_msvc.bat
