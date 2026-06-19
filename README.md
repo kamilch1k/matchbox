@@ -1,5 +1,7 @@
 # matchbox
 
+[![ci](https://github.com/kamilch1k/matchbox/actions/workflows/ci.yml/badge.svg)](https://github.com/kamilch1k/matchbox/actions/workflows/ci.yml)
+
 A single-instrument **limit-order-book matching engine** in modern C++20 — the
 core data-structure-and-invariants problem at the heart of every exchange.
 Header-only, **zero dependencies**, property-tested, and benchmarked at
